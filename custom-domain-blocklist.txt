@@ -75,3 +75,6 @@ tructiepbongdaonline.blog
 
 #3.12.26 (ruslid)
 luongson112.tv
+
+#18.12.26 (PSAPYTNB52816)
+polygon-bor-rpc.publicnode.com
